@@ -16,7 +16,8 @@ on:
 jobs:
   build-ipa:
     name: Build Audira.ipa (unsigned)
-    runs-on: macos-latest
+    # Intel macOS pool is usually less congested than the arm64 macos-latest pool.
+    runs-on: macos-15-intel
 
     steps:
       - name: Checkout
